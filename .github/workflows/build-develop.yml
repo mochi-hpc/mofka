@@ -13,4 +13,6 @@ jobs:
     - uses: actions/checkout@v4
     - uses: mochi-hpc/mochi-test-build-action@v4
       with:
+        extra-spack-repos: |
+          https://github.com/diaspora-project/diaspora-spack-packages spack_repo/diaspora
         package-version: "@develop"
